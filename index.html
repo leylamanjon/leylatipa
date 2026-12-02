@@ -1,7 +1,35 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="Leyla Tipa, diseñadora de productos digitales en La Paz, Bolivia. Investigación, diseño UX/UI, diseño web y branding, accesibles e inclusivos.">
-<title>Leyla Tipa | Diseñadora de productos digitales</title></head><body>
+<html lang="es"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Leyla Tipa | Diseñadora de productos digitales</title>
+<meta name="description" content="Diseñadora de productos digitales en La Paz, Bolivia. Investigación, diseño UX/UI, diseño web y branding, accesibles e inclusivos, para equipos y marcas de todo el mundo.">
+<meta name="author" content="Leyla Tipa">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#F7F7F7">
+<link rel="canonical" href="https://leylatipa.com/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Leyla Tipa">
+<meta property="og:locale" content="es_LA">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Leyla Tipa | Diseñadora de productos digitales">
+<meta property="og:description" content="Diseñadora de productos digitales en La Paz, Bolivia. Investigación, diseño UX/UI, diseño web y branding, accesibles e inclusivos, para equipos y marcas de todo el mundo.">
+<meta property="og:url" content="https://leylatipa.com/">
+<meta property="og:image" content="https://leylatipa.com/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logotipo de Leyla Tipa en amarillo sobre fondo azul">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Leyla Tipa | Diseñadora de productos digitales">
+<meta name="twitter:description" content="Diseñadora de productos digitales en La Paz, Bolivia. Investigación, diseño UX/UI, diseño web y branding, accesibles e inclusivos, para equipos y marcas de todo el mundo.">
+<meta name="twitter:image" content="https://leylatipa.com/og-image.png">
+<meta name="twitter:image:alt" content="Logotipo de Leyla Tipa en amarillo sobre fondo azul">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://leylatipa.com/#leyla", "name": "Leyla Tipa", "jobTitle": "Diseñadora de productos digitales", "description": "Diseñadora de productos digitales en La Paz, Bolivia. Investigación, diseño UX/UI, diseño web y branding, accesibles e inclusivos, para equipos y marcas de todo el mundo.", "url": "https://leylatipa.com/", "image": "https://leylatipa.com/og-image.png", "telephone": "+59177578343", "address": {"@type": "PostalAddress", "addressLocality": "La Paz", "addressCountry": "BO"}, "knowsLanguage": ["es", "en"], "knowsAbout": ["Diseño de producto digital", "Diseño UX", "Diseño UI", "Accesibilidad digital", "Diseño inclusivo", "Diseño web", "Branding"], "sameAs": ["https://www.linkedin.com/in/leylatipa/", "https://www.instagram.com/leylatipa/"]}, {"@type": "WebSite", "@id": "https://leylatipa.com/#web", "url": "https://leylatipa.com/", "name": "Leyla Tipa", "inLanguage": ["es", "en"], "publisher": {"@id": "https://leylatipa.com/#leyla"}}, {"@type": "ProfessionalService", "name": "Leyla Tipa, diseño de productos digitales", "url": "https://leylatipa.com/", "image": "https://leylatipa.com/og-image.png", "areaServed": "Worldwide", "provider": {"@id": "https://leylatipa.com/#leyla"}, "serviceType": ["Investigación de usuarios", "Diseño UX/UI", "Diseño web", "Branding"]}]}</script>
+</head><body>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..700&display=swap" rel="stylesheet">
@@ -28,6 +56,9 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offse
 .skip{position:absolute;left:16px;top:-60px;background:var(--ink);color:var(--paper);padding:10px 14px;z-index:30;font-size:11px;font-weight:500}
 .skip:focus{top:calc(env(safe-area-inset-top,0px) + 12px)}
 svg.logo{display:block;width:100%;height:auto}
+.sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.nav a[aria-current]{color:var(--ink)}
+#contenido:focus{outline:0}
 
 /* Cabecera */
 .head{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--paper);border-bottom:1px solid var(--line)}
@@ -223,10 +254,10 @@ body.intro-on,body.intro-fly{overflow:hidden}
   </div>
 </header>
 
-<main id="contenido">
-  <section class="hero" id="top">
+<main id="contenido" tabindex="-1">
+  <section class="hero" id="top" aria-labelledby="h-hero">
     <div class="wrap">
-      <h1 data-en="Hi! I’m Leyla, a product designer who believes in the power of digital accessibility and inclusive design.">¡Hola! Soy Leyla, diseñadora de productos digitales y creo en el poder de la accesibilidad digital y el diseño inclusivo.</h1>
+      <h1 id="h-hero" data-en="Hi! I’m Leyla, a product designer who believes in the power of digital accessibility and inclusive design.">¡Hola! Soy Leyla, diseñadora de productos digitales y creo en el poder de la accesibilidad digital y el diseño inclusivo.</h1>
       <div class="hero-row">
         <p data-en="Welcome to my little corner of the web, a space where I share my work, interests and everything that inspires me. No rush, no rules, no algorithms: just a place to connect authentically. I hope you enjoy your visit as much as I enjoyed creating it.">Te doy la bienvenida a mi rincón de la web, un espacio donde comparto mi trabajo, mis intereses y todo lo que me inspira. Sin prisa, sin reglas, sin algoritmos: solo un lugar para conectar de forma auténtica. Espero que disfrutes tu visita tanto como yo disfruté crearlo.</p>
         <a class="pill" href="#contacto"><i aria-hidden="true"></i><span data-en="Tight schedule, let's talk">Agenda ajustada, hablemos</span></a>
@@ -234,56 +265,58 @@ body.intro-on,body.intro-fly{overflow:hidden}
     </div>
   </section>
 
-  <section class="sec" id="trabajo">
+  <section class="sec" id="trabajo" aria-labelledby="h-trabajo">
     <div class="wrap">
-      <h2 class="label" data-en="Selected work">Trabajo seleccionado</h2>
+      <h2 id="h-trabajo" class="label" data-en="Selected work">Trabajo seleccionado</h2>
       <ul class="feat">
         <li><a class="fr" href="https://chacodeoro.com/" target="_blank" rel="noopener">
           <p class="n">Chaco de Oro</p>
           <p class="d" data-en="Website for the Bolivian brand of jewelry, objects and interior and exterior architecture, with a store that sends orders to WhatsApp.">Sitio web de la marca boliviana de joyería, objetos y arquitectura de espacios, con una tienda que envía los pedidos por WhatsApp.</p>
           <span class="m" data-en="Website · Store">Sitio web · Tienda</span>
           <span class="ar" aria-hidden="true">↗</span>
-        </a></li>
+        <span class="sr" data-en=" (opens in a new tab)"> (se abre en una pestaña nueva)</span></a></li>
         <li><a class="fr" href="https://master-blends.com/" target="_blank" rel="noopener">
           <p class="n">Master Blends</p>
           <p class="d" data-en="Website for the La Paz distillery of signature gins and spirits made with Andean and Amazonian botanicals, with its brands, cocktails and contract-distilling services.">Sitio web de la destilería de La Paz de ginebras y destilados de autor con botánicos andinos y amazónicos, con sus marcas, cócteles y servicios de maquila.</p>
           <span class="m" data-en="Design · Website">Diseño · Sitio web</span>
           <span class="ar" aria-hidden="true">↗</span>
-        </a></li>
+        <span class="sr" data-en=" (opens in a new tab)"> (se abre en una pestaña nueva)</span></a></li>
         <li><a class="fr" href="https://granierortizwines.com/" target="_blank" rel="noopener">
           <p class="n">Granier Ortiz</p>
           <p class="d" data-en="Brand and website for the family's 100 years of winemaking and the launch of the Prestige Gran Reserva Principia.">Marca y sitio web para los 100 años de la familia en la vinicultura y el lanzamiento del Prestige Gran Reserva Principia.</p>
           <span class="m" data-en="Brand · Website">Marca · Sitio web</span>
           <span class="ar" aria-hidden="true">↗</span>
-        </a></li>
-        <li><a class="fr" href="https://www.trendsetterbolivia.com/" target="_blank" rel="noopener">
-          <p class="n">Trendsetter Bolivia</p>
-          <p class="d" data-en="From a magazine to a national multiplatform outlet, with rigorous, fair coverage and stories that inform and delight.">De revista a medio multiplataforma nacional, con cobertura rigurosa y justa e historias que informan y deleitan.</p>
-          <span class="m" data-en="Design · Development · 2022">Diseño · Desarrollo · 2022</span>
+        <span class="sr" data-en=" (opens in a new tab)"> (se abre en una pestaña nueva)</span></a></li>
+        <li><a class="fr" href="https://www.edugrapes.com/" target="_blank" rel="noopener">
+          <p class="n">Edugrapes</p>
+          <p class="d" data-en="Website for a project that creates performative, participatory work with educators, artists and institutions, with audience development, training, labs and workshops for schools and young people.">Sitio web de un proyecto que crea propuestas performativas y participativas con educadores, artistas e instituciones, con desarrollo de públicos, formación, laboratorios y talleres para escuelas y jóvenes.</p>
+          <span class="m" data-en="Website">Sitio web</span>
           <span class="ar" aria-hidden="true">↗</span>
+          <span class="sr" data-en="(opens in a new tab)">(se abre en una pestaña nueva)</span>
         </a></li>
       </ul>
 
       <h3 class="label cmp-h" data-en="More projects">Más proyectos</h3>
       <ul class="cmp">
-        <li><a class="c" href="https://houseofthings.net/" target="_blank" rel="noopener"><span>House of Things</span><small><span data-en="Website">Sitio web</span><i aria-hidden="true">↗</i></small></a></li>
-        <li><a class="c" href="https://www.koh1noor.com/" target="_blank" rel="noopener"><span>Koinor</span><small><span data-en="Website">Sitio web</span><i aria-hidden="true">↗</i></small></a></li>
-        <li><a class="c" href="https://refugioestudiotaller.com/" target="_blank" rel="noopener"><span>Refugio Estudio Taller</span><small><span data-en="Website">Sitio web</span><i aria-hidden="true">↗</i></small></a></li>
-        <li><a class="c" href="https://casagaston.com/trabajando/" target="_blank" rel="noopener"><span>Casa Gastón</span><small><span data-en="Website">Sitio web</span><i aria-hidden="true">↗</i></small></a></li>
-        <li><a class="c" href="https://www.imagine.com.bo/" target="_blank" rel="noopener"><span>Imagine Marketing Digital</span><small><span data-en="Website">Sitio web</span><i aria-hidden="true">↗</i></small></a></li>
-        <li><a class="c" href="https://www.fondodemujeresbolivia.org.bo/" target="_blank" rel="noopener"><span>Fondo de Mujeres Bolivia</span><small><span data-en="Design · 2023">Diseño · 2023</span><i aria-hidden="true">↗</i></small></a></li>
-        <li><a class="c" href="https://www.tecmetric.com/" target="_blank" rel="noopener"><span>TecMetric</span><small><span data-en="Website">Sitio web</span><i aria-hidden="true">↗</i></small></a></li>
-        <li><div class="c"><span>Raquel Villar-Pérez</span><small><span data-en="Website">Sitio web</span><i></i></small></div></li>
-        <li><a class="c" href="https://soliaser.com/" target="_blank" rel="noopener"><span>Solía Ser</span><small><span data-en="Website">Sitio web</span><i aria-hidden="true">↗</i></small></a></li>
-        <li><a class="c" href="https://yapaofficial.com" target="_blank" rel="noopener"><span>YAPA</span><small><span data-en="Shopify store">Tienda Shopify</span><i aria-hidden="true">↗</i></small></a></li>
-        <li><a class="c" href="https://www.vivasantacruz.bo/" target="_blank" rel="noopener"><span>Santa Cruz de la Sierra</span><small><span data-en="Website">Sitio web</span><i aria-hidden="true">↗</i></small></a></li>
+        <li><a class="c" href="https://houseofthings.net/" target="_blank" rel="noopener"><span>House of Things</span><small><span data-en="Website">Sitio web</span><i aria-hidden="true">↗</i></small><span class="sr" data-en=" (opens in a new tab)"> (se abre en una pestaña nueva)</span></a></li>
+        <li><a class="c" href="https://www.koh1noor.com/" target="_blank" rel="noopener"><span>Koinor</span><small><span data-en="Website">Sitio web</span><i aria-hidden="true">↗</i></small><span class="sr" data-en=" (opens in a new tab)"> (se abre en una pestaña nueva)</span></a></li>
+        <li><a class="c" href="https://refugioestudiotaller.com/" target="_blank" rel="noopener"><span>Refugio Estudio Taller</span><small><span data-en="Website">Sitio web</span><i aria-hidden="true">↗</i></small><span class="sr" data-en=" (opens in a new tab)"> (se abre en una pestaña nueva)</span></a></li>
+        <li><a class="c" href="https://casagaston.com/trabajando/" target="_blank" rel="noopener"><span>Casa Gastón</span><small><span data-en="Website">Sitio web</span><i aria-hidden="true">↗</i></small><span class="sr" data-en=" (opens in a new tab)"> (se abre en una pestaña nueva)</span></a></li>
+        <li><a class="c" href="https://www.imagine.com.bo/" target="_blank" rel="noopener"><span>Imagine Marketing Digital</span><small><span data-en="Website">Sitio web</span><i aria-hidden="true">↗</i></small><span class="sr" data-en=" (opens in a new tab)"> (se abre en una pestaña nueva)</span></a></li>
+        <li><a class="c" href="https://www.trendsetterbolivia.com/" target="_blank" rel="noopener"><span>Trendsetter Bolivia</span><small><span data-en="Website">Sitio web</span><i aria-hidden="true">↗</i></small><span class="sr" data-en=" (opens in a new tab)"> (se abre en una pestaña nueva)</span></a></li>
+        <li><a class="c" href="https://www.fondodemujeresbolivia.org.bo/" target="_blank" rel="noopener"><span>Fondo de Mujeres Bolivia</span><small><span data-en="Design · 2023">Diseño · 2023</span><i aria-hidden="true">↗</i></small><span class="sr" data-en=" (opens in a new tab)"> (se abre en una pestaña nueva)</span></a></li>
+        <li><a class="c" href="https://www.tecmetric.com/" target="_blank" rel="noopener"><span>TecMetric</span><small><span data-en="Website">Sitio web</span><i aria-hidden="true">↗</i></small><span class="sr" data-en=" (opens in a new tab)"> (se abre en una pestaña nueva)</span></a></li>
+        <li><a class="c" href="https://raquelvillarperez.com/" target="_blank" rel="noopener"><span>Raquel Villar-Pérez</span><small><span data-en="Website">Sitio web</span><i aria-hidden="true">↗</i></small><span class="sr" data-en=" (opens in a new tab)"> (se abre en una pestaña nueva)</span></a></li>
+        <li><a class="c" href="https://soliaser.com/" target="_blank" rel="noopener"><span>Solía Ser</span><small><span data-en="Website">Sitio web</span><i aria-hidden="true">↗</i></small><span class="sr" data-en=" (opens in a new tab)"> (se abre en una pestaña nueva)</span></a></li>
+        <li><a class="c" href="https://yapaofficial.com" target="_blank" rel="noopener"><span>YAPA</span><small><span data-en="Shopify store">Tienda Shopify</span><i aria-hidden="true">↗</i></small><span class="sr" data-en=" (opens in a new tab)"> (se abre en una pestaña nueva)</span></a></li>
+        <li><a class="c" href="https://www.vivasantacruz.bo/" target="_blank" rel="noopener"><span>Santa Cruz de la Sierra</span><small><span data-en="Website">Sitio web</span><i aria-hidden="true">↗</i></small><span class="sr" data-en=" (opens in a new tab)"> (se abre en una pestaña nueva)</span></a></li>
       </ul>
     </div>
   </section>
 
-  <section class="sec lime" id="servicios">
+  <section class="sec lime" id="servicios" aria-labelledby="h-servicios">
     <div class="wrap">
-      <h2 class="label" data-en="Services">Servicios</h2>
+      <h2 id="h-servicios" class="label" data-en="Services">Servicios</h2>
       <p class="sec-h" data-en="Product design, from idea to screen">Diseño de producto, de la idea a la pantalla</p>
       <p class="sec-lead" data-en="One designer for the whole journey: I understand the people who will use the product, design it and support it through launch.">Una sola diseñadora para todo el recorrido: entiendo a las personas que usarán el producto, lo diseño y lo acompaño hasta su lanzamiento.</p>
       <ul class="svc">
@@ -346,11 +379,11 @@ body.intro-on,body.intro-fly{overflow:hidden}
   </section>
 
 
-  <section class="sec" id="sobre-mi">
+  <section class="sec" id="sobre-mi" aria-labelledby="h-sobre">
     <div class="wrap">
       <div class="cols">
         <div class="c-text">
-          <h2 class="label" data-en="About">Sobre mí</h2>
+          <h2 id="h-sobre" class="label" data-en="About">Sobre mí</h2>
           <p data-en="I'm Leyla, a digital product designer in La Paz, Bolivia. I believe digital accessibility and inclusive design are the foundation of a good product, not a layer added at the end.">Soy Leyla, diseñadora de productos digitales en La Paz, Bolivia. Creo que la accesibilidad digital y el diseño inclusivo son la base de un buen producto, no una capa que se agrega al final.</p>
           <p data-en="I research, design and test with users, and I work closely with development teams so what gets designed reaches production without losing quality.">Investigo, diseño y pruebo con usuarios, y trabajo de cerca con equipos de desarrollo para que lo diseñado llegue a producción sin perder calidad.</p>
         </div>
@@ -368,26 +401,27 @@ body.intro-on,body.intro-fly{overflow:hidden}
         <dt data-en="Tools">Herramientas</dt><dd>Webflow · Shopify · WordPress · Vercel · Supabase · GitHub</dd>
         <dt data-en="Languages">Idiomas</dt><dd data-en="Spanish, English">Español, inglés</dd>
         <dt data-en="Working">Modalidad</dt><dd data-en="Remote from La Paz, Bolivia (UTC−4)">Remoto desde La Paz, Bolivia (UTC−4)</dd>
-        <dt data-en="Also worked with">También he trabajado con</dt><dd>SCOBOL · <a href="https://www.edugrapes.com/" target="_blank" rel="noopener">Edugrapes</a> · <a href="https://ektimoevents.com/" target="_blank" rel="noopener">Ektimo Events</a> · <a href="https://www.mundodental.com.bo/" target="_blank" rel="noopener">Mundo Dental</a> · <a href="https://www.pabloescobarlaw.com/" target="_blank" rel="noopener">Pablo Escobar Law</a> · <a href="https://tacticostudio.com/" target="_blank" rel="noopener">Táctico Studio</a></dd>
+        <dt data-en="Also worked with">También he trabajado con</dt><dd>SCOBOL · <a href="https://ektimoevents.com/" target="_blank" rel="noopener">Ektimo Events<span class="sr" data-en=" (opens in a new tab)"> (se abre en una pestaña nueva)</span></a> · <a href="https://www.mundodental.com.bo/" target="_blank" rel="noopener">Mundo Dental<span class="sr" data-en=" (opens in a new tab)"> (se abre en una pestaña nueva)</span></a> · <a href="https://www.pabloescobarlaw.com/" target="_blank" rel="noopener">Pablo Escobar Law<span class="sr" data-en=" (opens in a new tab)"> (se abre en una pestaña nueva)</span></a> · <a href="https://tacticostudio.com/" target="_blank" rel="noopener">Táctico Studio<span class="sr" data-en=" (opens in a new tab)"> (se abre en una pestaña nueva)</span></a></dd>
       </dl>
     </div>
   </section>
 </main>
 
-<section class="blue" id="contacto">
+<section class="blue" id="contacto" aria-labelledby="h-contacto">
   <div class="wrap">
     <div class="ct">
       <div class="ct-main">
-        <h2 class="ct-h" data-en="Let's talk about your project">Hablemos de tu proyecto</h2>
+        <h2 id="h-contacto" class="ct-h" data-en="Let's talk about your project">Hablemos de tu proyecto</h2>
         <p class="ct-p" data-en="Send me the goal and timeline. I quote per project and reply by email or WhatsApp.">Envíame el objetivo y el plazo. Cotizo por proyecto y respondo por correo o WhatsApp.</p>
         <div class="ct-row">
           <h3 class="ct-h2" data-en="Email">Correo</h3>
           <a class="mail" id="mail" href="mailto:leylamanjon@gmail.com">leylamanjon@gmail.com</a>
           <button class="copy-mail" type="button" id="copy-mail" data-en="Copy address">Copiar correo</button>
+          <span class="sr" id="copy-status" role="status" aria-live="polite"></span>
         </div>
         <div class="ct-row">
           <h3 class="ct-h2">WhatsApp</h3>
-          <a class="mail" id="wa" href="https://wa.me/59177578343?text=Hola%20Leyla%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20hablar%20de%20un%20proyecto." target="_blank" rel="noopener">+591 77578343 ↗</a>
+          <a class="mail" id="wa" href="https://wa.me/59177578343?text=Hola%20Leyla%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20hablar%20de%20un%20proyecto." target="_blank" rel="noopener">+591 77578343 <span aria-hidden="true">↗</span><span class="sr" data-en=" (opens in a new tab)"> (se abre en una pestaña nueva)</span></a>
         </div>
       </div>
       <div class="ct-iso" aria-hidden="true"><svg viewBox="0 0 419 419" focusable="false"><use href="#lt-iso"/></svg></div>
@@ -399,8 +433,8 @@ body.intro-on,body.intro-fly{overflow:hidden}
   <div class="wrap">
     <span>© 2026 Leyla Tipa · La Paz, Bolivia</span>
     <div class="soc">
-      <a href="https://www.linkedin.com/in/leyla-manj%C3%B3n-283a10159/" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://www.instagram.com/leylatipa/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.linkedin.com/in/leylatipa/" target="_blank" rel="noopener">LinkedIn<span class="sr" data-en=" (opens in a new tab)"> (se abre en una pestaña nueva)</span></a>
+      <a href="https://www.instagram.com/leylatipa/" target="_blank" rel="noopener">Instagram<span class="sr" data-en=" (opens in a new tab)"> (se abre en una pestaña nueva)</span></a>
     </div>
     <div class="lang" role="group" aria-label="Idioma / Language">
       <button type="button" id="lang-es" aria-pressed="true">ES</button>
@@ -440,7 +474,8 @@ body.intro-on,body.intro-fly{overflow:hidden}
   var mailEl = document.getElementById('mail');
   function flash(msg) {
     cm.textContent = msg;
-    setTimeout(function () { cm.textContent = cm.getAttribute('data-' + document.documentElement.lang); }, 2200);
+    var st = document.getElementById('copy-status'); if (st) st.textContent = msg;
+    setTimeout(function () { cm.textContent = cm.getAttribute('data-' + document.documentElement.lang); if (st) st.textContent = ''; }, 2200);
   }
   cm.addEventListener('click', function () {
     var l = document.documentElement.lang === 'en' ? 'en' : 'es';
@@ -546,6 +581,30 @@ body.intro-on,body.intro-fly{overflow:hidden}
   window.addEventListener('pagehide', done);
 })();
 </script>
+<script>
+(function () {
+  if (!('IntersectionObserver' in window)) return;
+  var links = [].slice.call(document.querySelectorAll('.nav a'));
+  var map = {};
+  links.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      links.forEach(function (a) { a.removeAttribute('aria-current'); });
+      var a = map[e.target.id]; if (a) a.setAttribute('aria-current', 'location');
+    });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  Object.keys(map).forEach(function (id) { var el = document.getElementById(id); if (el) io.observe(el); });
+  // al saltar a una sección, el foco sigue al destino para teclado y lector de pantalla
+  links.concat([].slice.call(document.querySelectorAll('.skip,.pill'))).forEach(function (a) {
+    a.addEventListener('click', function () {
+      var el = document.getElementById(a.getAttribute('href').slice(1));
+      if (el) { if (!el.hasAttribute('tabindex')) el.setAttribute('tabindex', '-1'); el.focus({ preventScroll: true }); }
+    });
+  });
+})();
+</script>
+
 
 
 </body></html>

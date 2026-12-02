@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://leylatipa.com/sitemap.xml
